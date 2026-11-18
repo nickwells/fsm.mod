@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"github.com/nickwells/fsm.mod/fsm"
-	"github.com/nickwells/testhelper.mod/v2/testhelper"
+	"github.com/nickwells/testhelper.mod/v3/testhelper"
 )
 
 type underlying struct {
